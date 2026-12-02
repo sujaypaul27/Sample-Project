@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('color-scheme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="R.M.D. Engineering College (Autonomous Institution), Kavaraipettai, Tamil Nadu. Affiliated to Anna University, AICTE approved, NAAC B++ accredited, NBA accredited UG programmes, NIRF 2025 rank band 201-300."
+    />
+    <meta property="og:title" content="R.M.D. Engineering College | Autonomous Institution" />
+    <meta
+      property="og:description"
+      content="Official website of R.M.D. Engineering College, Kavaraipettai, Tamil Nadu. TNEA Counselling Code: 1101."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rmd.ac.in" />
+    <title>R.M.D. Engineering College | Kavaraipettai, Tamil Nadu</title>
+    <link rel="icon" type="image/png" href="/images/rmd-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "R.M.D. Engineering College",
+        "url": "https://rmd.ac.in",
+        "telephone": "+91-44-6791-9191",
+        "email": "principal@rmd.ac.in",
+        "foundingDate": "2001",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R.S.M. Nagar, Kavaraipettai, Gummidipoondi Taluk",
+          "addressLocality": "Tiruvallur",
+          "addressRegion": "TN",
+          "postalCode": "601206",
+          "addressCountry": "IN"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

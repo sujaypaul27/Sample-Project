@@ -1,0 +1,62 @@
+:root {
+  color-scheme: light dark;
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  --brand-crest: #3870c0;
+  --brand-navy: #122b52;
+  --brand-secondary: #1a2e4c;
+
+  --brand-primary: light-dark(#2b5ea8, #70a2f5);
+  --brand-primary-hover: light-dark(#1e4682, #8fb8fa);
+  --brand-primary-ink: light-dark(#ffffff, #0b1220);
+  --brand-tint: light-dark(#ebf2fc, #162642);
+
+  --brand-accent: light-dark(#9a6708, #e5a93b);
+  --brand-accent-bg: light-dark(#fef6e6, #2e210a);
+
+  --bg-canvas: light-dark(#ffffff, #0b1220);
+  --bg-surface: light-dark(#f7f9fc, #131d31);
+  --bg-elevated: light-dark(#ffffff, #19253d);
+  --bg-header: light-dark(rgba(255, 255, 255, 0.96), rgba(11, 18, 32, 0.96));
+
+  --ink-primary: light-dark(#0f172a, #f8fafc);
+  --ink-secondary: light-dark(#334155, #e2e8f0);
+  --ink-muted: light-dark(#475569, #cbd5e1);
+
+  --border-subtle: light-dark(#e2e8f0, #283652);
+  --border-strong: light-dark(#cbd5e1, #3b4d70);
+
+  --status-success-ink: light-dark(#15803d, #86efac);
+  --status-success-bg: light-dark(#dcfce7, #0f2e1b);
+  --status-warning-ink: light-dark(#9a5308, #fcd34d);
+  --status-warning-bg: light-dark(#fef3c7, #332308);
+  --status-error-ink: light-dark(#b91c1c, #fca5a5);
+  --status-error-bg: light-dark(#fee2e2, #381214);
+
+  --shadow-sm: light-dark(0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(0, 0, 0, 0.35));
+  --shadow-md: light-dark(0 8px 24px rgba(18, 43, 82, 0.08), 0 8px 24px rgba(0, 0, 0, 0.45));
+  --shadow-lg: light-dark(0 16px 40px rgba(18, 43, 82, 0.12), 0 16px 40px rgba(0, 0, 0, 0.55));
+}
+
+:root:has(> head > meta[name='color-scheme'][content='dark']) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name='color-scheme'][content='light']) {
+  color-scheme: light;
+}
